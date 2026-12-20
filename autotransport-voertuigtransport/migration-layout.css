@@ -1,0 +1,46 @@
+/* Original inline CSS captured from the live ACR page. Review before publishing. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+main.stage-main p{max-width:none;}
+body{font-family:Arial,sans-serif;margin:0;padding-bottom:90px;line-height:1.75;background:#0b0b0b;color:#eaeaea;text-align:center}
+.container{max-width:1100px;margin:auto;padding:40px 24px}
+h1{color:#FFD400;font-size:44px;margin:20px auto 18px auto;line-height:1.2}
+h2{color:#FFD400;margin-top:55px;font-size:28px}
+h3{color:#FFD400;margin-top:35px;font-size:22px}
+p{max-width:900px;margin:0 auto 18px auto}
+ul{list-style:none;padding:0;max-width:900px;margin:0 auto}
+ul li{margin-bottom:10px}
+a{color:#FFD400;text-decoration:underline;font-weight:bold}
+.highlight{background:#FFD400;color:#000;padding:28px;border-radius:6px;margin:45px auto;font-weight:bold;max-width:900px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:900px;margin:0 auto;text-align:left}
+.card{border:1px solid rgba(255,212,0,.25);border-radius:6px;padding:18px;background:rgba(255,255,255,.03)}
+.card strong{color:#FFD400}
+.btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px auto 0 auto;max-width:900px}
+.btn{display:inline-block;padding:14px 18px;border-radius:6px;font-weight:bold;text-decoration:none;border:1px solid rgba(255,212,0,.35)}
+.btn-primary{background:#FFD400;color:#000}
+.btn-secondary{background:rgba(255,255,255,.03);color:#FFD400}
+@media(max-width:768px){h1{font-size:30px}h2{font-size:24px}.grid{grid-template-columns:1fr}body{text-align:left}.container{padding:30px 18px}.highlight{text-align:left}.btn-row{justify-content:flex-start}}
+.sticky-belbalk{position:fixed;bottom:0;left:0;width:100%;background:#FFD400;padding:18px 10px;z-index:9999;box-shadow:0 -4px 20px rgba(0,0,0,.6);text-align:center}
+.sticky-belbalk a{color:#000;font-size:22px;font-weight:bold;text-decoration:none}
+
+main{background-color:#0b0b0b}.acr-transfer{font:400 17px/1.75 Arial,Helvetica,sans-serif;background:#0b0b0b;color:#eee;margin:0 auto;padding:36px 24px;max-width:1180px;overflow-wrap:anywhere;text-align:left}.acr-transfer *{box-sizing:border-box}.acr-transfer h1,.acr-transfer h2,.acr-transfer h3,.acr-transfer p,.acr-transfer li{font-family:Arial,Helvetica,sans-serif;text-align:left;letter-spacing:normal;text-transform:none}.acr-transfer h1{font-size:clamp(30px,5vw,48px);line-height:1.15;color:#ffd400;margin:0 0 24px}.acr-transfer h2{color:#ffd400;font-size:27px;line-height:1.3;margin:32px 0 14px}.acr-transfer h3{color:#eee;font-size:20px;line-height:1.4;margin:16px 0 8px}.acr-transfer p{margin:0 0 18px}.acr-transfer a{color:#ffd400;text-decoration:underline;text-underline-offset:3px}.acr-transfer a:focus-visible,.acr-transfer input:focus-visible{outline:3px solid #ffd400;outline-offset:3px}.acr-transfer img{max-width:100%;height:auto;border-radius:6px;display:block}.acr-transfer figure{margin:24px 0;max-width:780px}.acr-transfer figcaption{font-size:13px;color:#bfbfbf;margin-top:8px}.acr-transfer .layout,.acr-transfer .regional-detail{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:30px}.acr-transfer .panel,.acr-transfer .local-note,.acr-transfer .region-cta{padding:24px;background:#191919;border:1px solid #444;border-top:3px solid #ffd400;border-radius:6px;align-self:start}.acr-transfer .eyebrow{font-size:13px;font-weight:700;color:#ffd400!important}.acr-transfer .actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.acr-transfer .button{display:inline-block;background:#ffd400;border:2px solid #ffd400;color:#111;min-height:48px;padding:12px 18px;border-radius:5px;font-weight:700;text-decoration:none}.acr-transfer .button.secondary{color:#ffd400;background:transparent}.acr-transfer .village-grid,.acr-transfer .place-links,.acr-transfer .cards,.acr-transfer .situation-grid,.acr-transfer .photo-grid,.acr-transfer .service-grid,.acr-transfer .advice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.acr-transfer .village,.acr-transfer .place-links>a,.acr-transfer .card,.acr-transfer .situation,.acr-transfer .advice-card{display:block;background:#171717;border:1px solid #444;border-radius:5px;padding:16px}.acr-transfer .place-links>a strong,.acr-transfer .place-links>a span,.acr-transfer .village span{display:block}.acr-transfer .place-links>a span,.acr-transfer .village span{font-size:14px;color:#ccc}.acr-transfer .section{padding:12px 0}.acr-transfer .region-group{margin:25px 0}.acr-transfer .field-note,.acr-transfer .postal{font-size:14px;color:#ccc}.acr-transfer ul{padding-left:22px;list-style:disc}.acr-transfer li{margin:8px 0}.acr-transfer input[type=search]{display:block;width:100%;padding:14px;border:1px solid #888;border-radius:4px;background:#fff;color:#111;margin:12px 0}.acr-transfer details{border-bottom:1px solid #555;padding:16px 0}.acr-transfer summary{font-weight:bold;cursor:pointer}.acr-transfer [hidden]{display:none!important}.acr-transfer .migrate-links{border-top:1px solid #555;margin-top:30px;padding-top:20px}
+@media(max-width:760px){.acr-transfer{padding:28px 18px;font-size:16px}.acr-transfer .layout,.acr-transfer .regional-detail{grid-template-columns:1fr}.acr-transfer .village-grid,.acr-transfer .place-links,.acr-transfer .cards,.acr-transfer .situation-grid,.acr-transfer .photo-grid,.acr-transfer .service-grid,.acr-transfer .advice-grid{grid-template-columns:1fr}.acr-transfer h2{font-size:24px}}
+
+body{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+.sticky-belbalk,.sticky-belknop,#acr-buurt .callbar,.acrx .sticky{display:none!important}
+#acr-global-contact,#acr-global-contact *{box-sizing:border-box}
+#acr-global-contact{position:fixed;inset:auto 0 0;z-index:2147483000;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px;padding:10px max(12px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:#0b0b0b;border-top:2px solid #ffd400;font-family:Arial,Helvetica,sans-serif;line-height:1.3;text-align:center;margin:0;width:100%;isolation:isolate}
+#acr-global-contact a{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:54px;padding:8px 10px;border-radius:6px;font-size:17px;font-weight:800;text-decoration:none;letter-spacing:0;margin:0}
+#acr-global-contact .acr-contact-call{background:#ffd400;color:#111;border:2px solid #ffd400}
+#acr-global-contact .acr-contact-wa{background:#111;color:#ffd400;border:2px solid #ffd400}
+#acr-global-contact small{display:block;font:inherit;font-size:15px;font-weight:600}
+#acr-global-contact a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:550px){#acr-global-contact{gap:8px;padding-left:9px;padding-right:9px}#acr-global-contact a{font-size:15px;min-height:58px;padding:7px 6px}#acr-global-contact small{font-size:14px}}
+@media print{#acr-global-contact{display:none}body{padding-bottom:0!important}}
+
+.acr-transfer .layout:has(>article:only-child),.acr-transfer .regional-detail:has(>article:only-child){display:block}main .s:has(.acr-transfer){background-color:#0b0b0b!important}#acr-help-nav{background:#111;color:#eee;padding:24px;text-align:center;font:700 16px/1.9 Arial,sans-serif}#acr-help-nav a{color:#ffd400;text-decoration:underline}#acr-help-nav a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+main .s:not(.wnd-background-image):has(.acr-transfer) .s-bg{background-color:#0b0b0b!important}
+/* Adapt only the static migration wrapper, keeping the original inner layout. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+.stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
+.stage-head{position:relative;z-index:10001;}

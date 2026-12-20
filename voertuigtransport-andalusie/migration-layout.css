@@ -1,0 +1,174 @@
+/* Original inline CSS captured from the live ACR page. Review before publishing. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+main.stage-main p{max-width:none;}
+#acr-andalusie{--yellow:#ffd400;--black:#0b0b0b;--text:#eee;--muted:#bfbfbf;position:relative;background:var(--black);color:var(--text);font:400 17px/1.7 Arial,Helvetica,sans-serif;text-align:left;overflow-wrap:break-word;padding:0 0 86px;margin:0;width:100%;isolation:isolate;color-scheme:dark}
+#acr-andalusie *,#acr-andalusie *::before,#acr-andalusie *::after{box-sizing:border-box}
+#acr-andalusie .acr-wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 32px}
+#acr-andalusie h1,#acr-andalusie h2,#acr-andalusie h3,#acr-andalusie p{font-family:Arial,Helvetica,sans-serif;text-align:left;text-transform:none;float:none;margin:0;padding:0;letter-spacing:normal;color:inherit}
+#acr-andalusie h1{font-size:56px;line-height:1.07;letter-spacing:-2px;font-weight:800;margin-bottom:25px}
+#acr-andalusie h2{font-size:32px;line-height:1.25;letter-spacing:-.7px;font-weight:750;margin-bottom:18px}
+#acr-andalusie h3{font-size:21px;line-height:1.35;font-weight:700;margin-bottom:10px}
+#acr-andalusie p{margin-bottom:18px}
+#acr-andalusie a{font-family:inherit;color:var(--yellow);text-underline-offset:4px}
+#acr-andalusie a:focus-visible,#acr-andalusie summary:focus-visible{outline:3px solid var(--yellow);outline-offset:5px}
+#acr-andalusie p.acr-eyebrow{font-size:12px;line-height:1.5;font-weight:700;letter-spacing:1.7px;color:var(--yellow);text-transform:uppercase;margin:0 0 18px}
+#acr-andalusie .acr-hero{position:relative;min-height:545px;display:flex;align-items:center;background:#1b1b1b;isolation:isolate;border-bottom:5px solid var(--yellow)}
+#acr-andalusie .acr-hero-photo{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:60% 62%;z-index:0}
+#acr-andalusie .acr-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.83) 33%,rgba(0,0,0,.28) 72%,rgba(0,0,0,.12));z-index:1}
+#acr-andalusie .acr-hero .acr-wrap{position:relative;z-index:2;padding-top:60px;padding-bottom:60px}
+#acr-andalusie .acr-hero-copy{max-width:600px}
+#acr-andalusie .acr-hero h1 span{display:block;color:var(--yellow)}
+#acr-andalusie .acr-lead{font-size:20px;line-height:1.6;max-width:500px;margin-bottom:26px}
+#acr-andalusie .acr-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:15px 25px;border:2px solid var(--yellow);border-radius:5px;background:var(--yellow);color:#111;font-size:20px;font-weight:700;line-height:1.3;text-decoration:none;box-shadow:none;text-align:center}
+#acr-andalusie .acr-button:hover{background:#ffe65b;border-color:#ffe65b}
+#acr-andalusie .acr-button:focus-visible{outline-color:#fff}
+#acr-andalusie .acr-button svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#acr-andalusie .acr-hero-note{font-size:13px;line-height:1.6;color:#d5d5d5;margin:18px 0 0;max-width:460px}
+#acr-andalusie .acr-assurances{display:flex;gap:18px;justify-content:space-between;list-style:none;padding:21px 0;margin:0;border-bottom:1px solid #333;font-size:14px;line-height:1.5;color:#d0d0d0}
+#acr-andalusie .acr-assurances li{padding:0;margin:0}
+#acr-andalusie .acr-assurances b{color:var(--yellow);margin-right:7px}
+#acr-andalusie .acr-section{padding-top:52px;padding-bottom:52px}
+#acr-andalusie .acr-section-intro{max-width:680px;color:var(--muted);margin-bottom:28px}
+#acr-andalusie .acr-services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#acr-andalusie .acr-service{min-width:0;padding:27px 24px 26px;background:#171717;border-top:3px solid var(--yellow);border-radius:0 0 5px 5px}
+#acr-andalusie .acr-service svg{display:block;width:38px;height:38px;margin-bottom:23px;fill:none;stroke:var(--yellow);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#acr-andalusie .acr-service p{font-size:15px;line-height:1.75;color:var(--muted);margin:0}
+#acr-andalusie .acr-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:58px}
+#acr-andalusie .acr-local{background:#111;border-top:1px solid #303030;border-bottom:1px solid #303030}
+#acr-andalusie .acr-local p{color:var(--muted);font-size:16px}
+#acr-andalusie .acr-local strong{color:#eee}
+#acr-andalusie .acr-local .acr-small{font-size:14px;margin-bottom:0}
+#acr-andalusie .acr-guide{border-left:3px solid var(--yellow);padding-left:25px}
+#acr-andalusie .acr-guide h3{font-size:18px;color:var(--yellow)}
+#acr-andalusie .acr-guide p{font-size:15px;margin-bottom:22px}
+#acr-andalusie .acr-guide p:last-child{margin-bottom:0}
+#acr-andalusie .acr-cost{padding:29px;border:1px solid #3f3f3f;border-radius:6px;align-self:start}
+#acr-andalusie .acr-cost p{font-size:16px;color:var(--muted)}
+#acr-andalusie .acr-cost .acr-text-link{display:inline-block;font-size:15px;font-weight:bold;margin-top:3px}
+#acr-andalusie .acr-faq h2{margin-bottom:6px}
+#acr-andalusie details{margin:0;padding:17px 0;border-bottom:1px solid #363636;color:var(--text)}
+#acr-andalusie summary{list-style:none;display:flex;align-items:start;justify-content:space-between;gap:16px;font-size:16px;line-height:1.55;font-weight:700;cursor:pointer;min-height:26px}
+#acr-andalusie summary::-webkit-details-marker{display:none}
+#acr-andalusie summary::after{content:'+';font-size:23px;font-weight:400;color:var(--yellow);line-height:1.1;flex:none}
+#acr-andalusie details[open] summary::after{content:'−'}
+#acr-andalusie details:not([open]) > p{display:none}
+#acr-andalusie details p{font-size:15px;line-height:1.75;color:var(--muted);margin:14px 0 0}
+#acr-andalusie .acr-end{border-top:1px solid #333;padding:28px 0 25px}
+#acr-andalusie .acr-end .acr-wrap{display:flex;justify-content:space-between;align-items:center;gap:24px}
+#acr-andalusie .acr-end h2{font-size:23px;margin-bottom:5px;color:var(--yellow)}
+#acr-andalusie .acr-end p{font-size:14px;color:var(--muted);margin:0}
+#acr-andalusie .acr-end a{font-size:14px;font-weight:bold;white-space:nowrap}
+#acr-andalusie .acr-callbar{position:fixed;bottom:0;left:0;right:0;z-index:2147483000;background:var(--yellow);color:#111;padding:12px 24px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 20px #0006}
+#acr-andalusie .acr-callbar a{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1076px;min-height:45px;margin:0 auto;color:#111;text-decoration:none;line-height:1.3}
+#acr-andalusie .acr-label-short{display:none}
+#acr-andalusie .acr-callbar-label{font-size:15px;font-weight:bold}
+#acr-andalusie .acr-callbar-label small{display:block;font-size:12px;font-weight:400;margin-top:3px}
+#acr-andalusie .acr-callbar-number{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;font-size:27px;letter-spacing:.1px;font-weight:bold}
+#acr-andalusie .acr-callbar-number svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#acr-andalusie .acr-callbar a:focus-visible{outline-color:#111}
+#acr-andalusie .acr-callbar a:hover .acr-callbar-number{text-decoration:underline}
+@media(max-width:760px){
+#acr-andalusie .acr-wrap{padding-left:22px;padding-right:22px}
+#acr-andalusie .acr-hero{min-height:510px}
+#acr-andalusie .acr-hero .acr-wrap{padding-top:44px;padding-bottom:44px}
+#acr-andalusie .acr-hero-photo{object-position:61% center}
+#acr-andalusie .acr-hero::before{background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.6))}
+#acr-andalusie h1{font-size:36px;letter-spacing:-1.2px}
+#acr-andalusie .acr-lead{font-size:18px;line-height:1.65;max-width:440px}
+#acr-andalusie .acr-button{font-size:18px;min-height:56px;padding:14px 18px}
+#acr-andalusie .acr-hero-note{font-size:12px}
+#acr-andalusie h2{font-size:28px}
+#acr-andalusie .acr-assurances{gap:12px;flex-wrap:wrap;justify-content:flex-start;font-size:12px;padding:17px 0}
+#acr-andalusie .acr-section{padding-top:36px;padding-bottom:36px}
+#acr-andalusie .acr-services{grid-template-columns:1fr;gap:15px}
+#acr-andalusie .acr-service{padding:22px}
+#acr-andalusie .acr-service svg{float:left;width:30px;height:30px;margin:0 15px 14px 0}
+#acr-andalusie .acr-service h3{font-size:20px;margin-bottom:17px}
+#acr-andalusie .acr-service p{clear:both}
+#acr-andalusie .acr-split{grid-template-columns:1fr;gap:30px}
+#acr-andalusie .acr-cost{padding:24px}
+#acr-andalusie .acr-end .acr-wrap{display:block}
+#acr-andalusie .acr-end a{display:inline-block;margin-top:16px}
+#acr-andalusie .acr-callbar{padding:12px 18px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+#acr-andalusie .acr-callbar a{gap:10px}
+#acr-andalusie .acr-label-full{display:none}
+#acr-andalusie .acr-label-short{display:inline}
+#acr-andalusie .acr-callbar-label{font-size:11px;max-width:80px}
+#acr-andalusie .acr-callbar-label small{font-size:10px}
+#acr-andalusie .acr-callbar-number{font-size:21px;gap:6px}
+#acr-andalusie .acr-callbar-number svg{width:19px;height:19px}
+}
+@media(max-width:360px){#acr-andalusie h1{font-size:33px}#acr-andalusie .acr-callbar-label{max-width:75px;font-size:10px}#acr-andalusie .acr-callbar-label small{display:none}#acr-andalusie .acr-callbar-number{font-size:20px}#acr-andalusie .acr-callbar{padding-left:14px;padding-right:14px}}
+@media print{#acr-andalusie .acr-callbar{display:none}#acr-andalusie{padding-bottom:0}}
+
+#acr-andalusie .acr-hero-copy{max-width:680px}
+#acr-andalusie .acr-hero-photo{object-position:65% 58%}
+#acr-andalusie .acr-hero .acr-lead{max-width:510px}
+#acr-andalusie .acr-route-section{padding-top:36px;padding-bottom:38px;border-bottom:1px solid #333}
+#acr-andalusie .acr-route-title{font-size:21px;margin-bottom:18px}
+#acr-andalusie .acr-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+#acr-andalusie .acr-route{display:block;padding:18px 20px;background:#171717;border:1px solid #3b3b3b;border-radius:5px;color:#eee;text-decoration:none;min-width:0}
+#acr-andalusie .acr-route:hover{border-color:#ffd400;background:#1e1e1e}
+#acr-andalusie .acr-route strong{display:block;color:#ffd400;font-size:18px;margin-bottom:3px}
+#acr-andalusie .acr-route span{font-size:13px;line-height:1.5;color:#c4c4c4}
+#acr-andalusie .acr-photo-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:42px;align-items:center}
+#acr-andalusie figure{margin:0;min-width:0}
+#acr-andalusie .acr-work-photo{display:block;width:100%;height:auto;border-radius:7px;aspect-ratio:4/3;object-fit:cover}
+#acr-andalusie figcaption{font-size:12px;color:#a8a8a8;margin-top:9px}
+#acr-andalusie .acr-photo-copy p.acr-eyebrow{color:#ffd400;font-size:12px}
+#acr-andalusie .acr-photo-copy p{font-size:16px;color:#bfbfbf}
+#acr-andalusie .acr-vehicle-list{padding-left:20px;margin:16px 0 18px;color:#eee;font-size:15px}
+#acr-andalusie .acr-vehicle-list li{margin-bottom:5px}
+#acr-andalusie .acr-photo-copy .acr-text-link{font-size:14px;font-weight:bold}
+#acr-andalusie .acr-process{background:#111;border-block:1px solid #303030}
+#acr-andalusie .acr-step-number{display:block;font-size:25px;line-height:1;font-weight:bold;color:#ffd400;margin-bottom:24px}
+#acr-andalusie .acr-information{font-size:14px;margin-top:23px;color:#bfbfbf}
+#acr-andalusie .acr-information strong{color:#eee}
+#acr-andalusie .acr-services{list-style:none;margin:0;padding:0}
+#acr-andalusie .acr-secondary-action{font-size:14px;display:inline-block;margin-top:17px;color:#ffd400;font-weight:bold}
+@media(max-width:760px){
+#acr-andalusie .acr-callbar-label{max-width:55px}
+#acr-andalusie .acr-hero{min-height:500px}
+#acr-andalusie .acr-hero-photo{object-position:57% center}
+#acr-andalusie .acr-routes{grid-template-columns:1fr;gap:10px}
+#acr-andalusie .acr-route{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 17px}
+#acr-andalusie .acr-route strong{margin:0;font-size:17px}
+#acr-andalusie .acr-route span{font-size:12px;text-align:right}
+#acr-andalusie .acr-photo-row{grid-template-columns:1fr;gap:26px}
+#acr-andalusie .acr-photo-copy h2{font-size:27px}
+#acr-andalusie .acr-step-number{font-size:21px;margin-bottom:14px}
+}
+
+#acr-andalusie .acr-directions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+#acr-andalusie .acr-direction{padding:25px;background:#171717;border-left:3px solid #ffd400;border-radius:0 5px 5px 0}
+#acr-andalusie .acr-direction h3{font-size:22px;color:#ffd400}
+#acr-andalusie .acr-direction p{font-size:15px;color:#bfbfbf;margin:0}
+#acr-andalusie .acr-route-section .acr-route strong{font-size:17px}
+#acr-andalusie .acr-route-section .acr-route span{font-size:12px}
+#acr-andalusie .acr-photo-copy p.acr-eyebrow{color:#ffd400}
+@media(max-width:760px){#acr-andalusie .acr-directions{grid-template-columns:1fr;gap:15px}#acr-andalusie .acr-direction{padding:21px}#acr-andalusie .acr-route{flex-wrap:wrap}#acr-andalusie .acr-route span{text-align:left}}
+
+@media(max-width:520px){#acr-andalusie .acr-callbar-label{flex-shrink:0}#acr-andalusie .acr-callbar-label small{white-space:nowrap;font-size:10px}}
+
+#acr-andalusie .acr-hero h1{font-size:clamp(30px,4vw,52px)}
+@media(max-width:520px){#acr-andalusie .acr-hero h1{font-size:29px;letter-spacing:-.7px}}
+
+body{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+.sticky-belbalk,.sticky-belknop,#acr-buurt .callbar,.acrx .sticky{display:none!important}
+#acr-global-contact,#acr-global-contact *{box-sizing:border-box}
+#acr-global-contact{position:fixed;inset:auto 0 0;z-index:2147483000;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px;padding:10px max(12px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:#0b0b0b;border-top:2px solid #ffd400;font-family:Arial,Helvetica,sans-serif;line-height:1.3;text-align:center;margin:0;width:100%;isolation:isolate}
+#acr-global-contact a{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:54px;padding:8px 10px;border-radius:6px;font-size:17px;font-weight:800;text-decoration:none;letter-spacing:0;margin:0}
+#acr-global-contact .acr-contact-call{background:#ffd400;color:#111;border:2px solid #ffd400}
+#acr-global-contact .acr-contact-wa{background:#111;color:#ffd400;border:2px solid #ffd400}
+#acr-global-contact small{display:block;font:inherit;font-size:15px;font-weight:600}
+#acr-global-contact a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:550px){#acr-global-contact{gap:8px;padding-left:9px;padding-right:9px}#acr-global-contact a{font-size:15px;min-height:58px;padding:7px 6px}#acr-global-contact small{font-size:14px}}
+@media print{#acr-global-contact{display:none}body{padding-bottom:0!important}}
+
+.acr-transfer .layout:has(>article:only-child),.acr-transfer .regional-detail:has(>article:only-child){display:block}main .s:has(.acr-transfer){background-color:#0b0b0b!important}#acr-help-nav{background:#111;color:#eee;padding:24px;text-align:center;font:700 16px/1.9 Arial,sans-serif}#acr-help-nav a{color:#ffd400;text-decoration:underline}#acr-help-nav a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+main .s:not(.wnd-background-image):has(.acr-transfer) .s-bg{background-color:#0b0b0b!important}
+/* Adapt only the static migration wrapper, keeping the original inner layout. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+.stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
+.stage-head{position:relative;z-index:10001;}
