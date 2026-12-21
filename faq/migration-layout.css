@@ -74,3 +74,16 @@ main .s:not(.wnd-background-image):has(.acr-transfer) .s-bg{background-color:#0b
 main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
 .stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
 .stage-head{position:relative;z-index:10001;}
+
+/* Fix dark-on-dark legacy content; applies only to the classic content section. */
+main.stage-main .s:has(.acr-transfer){background:#0b0b0b!important;color:#f2f2f2}
+main.stage-main .s:has(.acr-transfer) .container{color:#f2f2f2}
+main.stage-main .s:has(.acr-transfer) .container :is(h1,h2,h3){color:#ffd400}
+main.stage-main .s:has(.acr-transfer) .container a{color:#ffd400;text-decoration:underline;text-underline-offset:3px}
+main.stage-main .s:has(.acr-transfer) .b-html > .b-c > div:not(.sticky-belknop) > h3{color:#ffd400}
+main.stage-main .s:has(.acr-transfer) .b-html > .b-c > div:not(.sticky-belknop) > ul a{color:#ffd400;text-decoration:underline}
+main.stage-main .s:has(.acr-transfer) .container hr{border:0;border-top:1px solid #494949;margin:24px 0}
+@media (max-width:640px){main.stage-main .s:has(.acr-transfer) .container{padding:18px 16px;overflow-wrap:anywhere}
+main.stage-main .s:has(.acr-transfer) .container h1{font-size:clamp(27px,7vw,34px);line-height:1.2}
+main.stage-main .s:has(.acr-transfer) .container h2{font-size:23px;line-height:1.3}
+main.stage-main .s:has(.acr-transfer) .container ul{margin-left:0;padding-left:22px}}
