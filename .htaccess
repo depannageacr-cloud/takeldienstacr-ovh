@@ -1,13 +1,20 @@
 Options -Indexes
 DirectoryIndex index.html
 <IfModule mod_setenvif.c>
-SetEnvIfNoCase Host "^(www\.)?takeldienstacr\.be(:[0-9]+)?$" acr_production
+SetEnvIfNoCase Host "^(www\.)?takeldienstacr\.(be|com)(:[0-9]+)?$" acr_production
 </IfModule>
 <IfModule mod_headers.c>
 Header always set X-Robots-Tag "noindex, nofollow" env=!acr_production
 </IfModule>
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# Both former SiteBuilder hosts point directly to the primary HTTPS site.
+RewriteCond %{HTTP_HOST} ^(www\.)?takeldienstacr\.com(:[0-9]+)?$ [NC]
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/ [NC]
+RewriteRule ^(?:(?:index\.(?:html?|php)|home|startpagina)/?)?$ https://www.takeldienstacr.be/ [R=301,L,NC]
+RewriteCond %{HTTP_HOST} ^(www\.)?takeldienstacr\.com(:[0-9]+)?$ [NC]
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/ [NC]
+RewriteRule ^ https://www.takeldienstacr.be%{REQUEST_URI} [R=301,L,NE]
 # Test hosts stay out of crawlers. Production hosts retain their original canonical paths.
 RewriteCond %{HTTP_HOST} !^(www\.)?takeldienstacr\.be(:[0-9]+)?$ [NC]
 RewriteRule ^robots\.txt$ robots-stage.txt [L]
